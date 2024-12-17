@@ -1,0 +1,44 @@
+{
+  "name": "mantle",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "check": "yarn lint && yarn typecheck",
+    "postinstall": "husky"
+  },
+  "dependencies": {
+    "@mantine/carousel": "^7.13.2",
+    "@mantine/charts": "^7.13.2",
+    "@mantine/core": "^7.13.2",
+    "@mantine/form": "^7.13.2",
+    "@mantine/hooks": "^7.13.2",
+    "@mantine/modals": "^7.13.2",
+    "@mantine/notifications": "^7.13.2",
+    "@mantine/nprogress": "^7.13.2",
+    "@tabler/icons-react": "^3.19.0",
+    "embla-carousel-react": "^7.1.0",
+    "next": "14.2.15",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "2",
+    "tabler-icons-react": "^1.56.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.15",
+    "husky": "^9.1.6",
+    "postcss": "^8.4.47",
+    "postcss-preset-mantine": "^1.17.0",
+    "postcss-simple-vars": "^7.0.1",
+    "typescript": "^5"
+  },
+  "packageManager": "yarn@4.5.0+sha512.837566d24eec14ec0f5f1411adb544e892b3454255e61fdef8fd05f3429480102806bac7446bc9daff3896b01ae4b62d00096c7e989f1596f2af10b927532f39"
+}

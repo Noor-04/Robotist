@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  /* -webkit-tap-highlight-color: transparent; */
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+::-moz-selection {
+  /* Code for Firefox */
+  color: var(--mantine-color-white);
+  background: var(--mantine-color-red-7);
+}
+
+::selection {
+  color: var(--mantine-color-white);
+  background: var(--mantine-color-red-7);
+}
+
+html,
+body {
+  user-select: none;
+
+  /* font-size: 100%; */
+  background-color: #f4f4f6;
+
+  scroll-behavior: smooth;
+}
+
+.placeholder-col {
+  ::placeholder {
+    color: #141414;
+  }
+
+  --input-height: fit-content !important;
+}
+
+.mantine-InputPlaceholder-placeholder {
+  color: #141414;
+}
+
+.faq-accordion {
+  :hover {
+    background-color: #F2EBFD;
+    border-radius: var(--mantine-radius-md);
+  }
+}
+
+.outline-style {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 3px;
+}
